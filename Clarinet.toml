@@ -1,0 +1,23 @@
+[project]
+name = "cipher-governance-protocol"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/cipher-governance-protocol/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.cipher-governance-protocol]
+path = "contracts/cipher-governance-protocol.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
